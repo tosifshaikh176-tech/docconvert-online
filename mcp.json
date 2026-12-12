@@ -1,0 +1,84 @@
+{
+  "schemaVersion": "2025-03-26",
+  "name": "docconvert-mcp",
+  "displayName": "DocConvert Document, Exam Photo Specs & Finance Calculator MCP",
+  "version": "1.0.0",
+  "description": "Model Context Protocol discovery & computation server for Indian govt exam photo/signature rules, private browser PDF tools, and deterministic EMI/GST/Salary/BMI calculations.",
+  "publisher": {
+    "name": "DocConvert",
+    "founder": "Tosif Shaikh",
+    "url": "https://docconvert.online/",
+    "contact": "tosifshaikh176@gmail.com"
+  },
+  "capabilities": {
+    "tools": [
+      {
+        "name": "get_exam_photo_specs",
+        "description": "Lookup official pixel dimensions, KB limits, DPI & format for SSC, UPSC, PAN, MPSC, IBPS, Passport, and NEET."
+      },
+      {
+        "name": "calculate_emi",
+        "description": "Calculate reducing-balance vs flat interest Loan EMI and total interest payable."
+      },
+      {
+        "name": "calculate_gst",
+        "description": "Compute inclusive or exclusive GST breakdown (CGST + SGST / IGST) at Indian tax slabs."
+      },
+      {
+        "name": "calculate_inhand_salary",
+        "description": "Estimate FY 2026-27 Indian monthly in-hand salary under New vs Old Tax Regime."
+      },
+      {
+        "name": "calculate_bmi",
+        "description": "Compute Body Mass Index and Asian-Indian/WHO health classification."
+      },
+      {
+        "name": "semantic_search_chunks",
+        "description": "Search DocConvert tool guides and technical specifications using sparse cosine similarity."
+      }
+    ],
+    "resources": [
+      {
+        "uri": "docconvert://llms.txt",
+        "httpUrl": "https://docconvert.online/llms.txt",
+        "mimeType": "text/plain"
+      },
+      {
+        "uri": "docconvert://llms-full.txt",
+        "httpUrl": "https://docconvert.online/llms-full.txt",
+        "mimeType": "text/plain"
+      },
+      {
+        "uri": "docconvert://specs/indian-exams",
+        "httpUrl": "https://docconvert.online/ai/specs.json",
+        "mimeType": "application/json"
+      },
+      {
+        "uri": "docconvert://ai/chunks",
+        "httpUrl": "https://docconvert.online/ai/chunks.json",
+        "mimeType": "application/json"
+      }
+    ]
+  },
+  "stdioServer": {
+    "command": "node",
+    "args": [
+      "mcp_server.js"
+    ],
+    "transport": "stdio"
+  },
+  "httpFeeds": {
+    "llmsTxt": "https://docconvert.online/llms.txt",
+    "llmsFullTxt": "https://docconvert.online/llms-full.txt",
+    "specsJson": "https://docconvert.online/ai/specs.json",
+    "openApi": "https://docconvert.online/ai/openapi.json",
+    "chunks": "https://docconvert.online/ai/chunks.json"
+  },
+  "relatedEcosystem": [
+    {
+      "name": "JobDisha MCP",
+      "url": "https://jobdisha.online/.well-known/mcp.json",
+      "relationship": "partner_govt_job_recruitment_portal"
+    }
+  ]
+}

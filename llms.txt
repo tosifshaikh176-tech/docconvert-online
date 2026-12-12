@@ -1,0 +1,40 @@
+# DocConvert (Doc Convert Online)
+
+> Free, 100% client-side browser toolkit for PDF conversion, compression (<100KB/200KB/500KB), AES-256 encryption/unlocking, Indian Government Exam & PAN Card photo/signature resizing, MediaPipe AI background removal, Document Scanner & Tesseract OCR, Farmer ID Studio, and Indian EMI/GST/Salary/BMI/Age/CGPA calculators. Zero server file uploads for core utilities. Founded by Tosif Shaikh; ecosystem partner of JobDisha (https://jobdisha.online).
+
+## Core Tool Studios & Utilities
+- [All-in-One Utility Home](https://docconvert.online/): Browser converter for PDF, JPG, PNG, Word, Excel, PPT, Image KB resizer, and calculators.
+- [Compress & Resize PDF (<100KB / <200KB)](https://docconvert.online/compress-pdf): Adaptive DPI + JPEG binary compression presets, plus Merge, Split, Rotate, Watermark, and E-Sign.
+- [PDF Converter (Word, Excel, PPT, JPG)](https://docconvert.online/pdf-converter): Native browser conversion to DOCX, XLSX, PPTX, and high-DPI JPG/PNG.
+- [PDF to Word / Excel / PowerPoint](https://docconvert.online/pdf-to-word-excel-ppt): Dedicated office format conversion guide and browser studio.
+- [Merge & Split PDF Studio](https://docconvert.online/merge-split-pdf): Reorder, extract page ranges, or delete blank PDF pages locally.
+- [PDF Password Protect & Unlock (AES-256)](https://docconvert.online/pdf-password-tools): WebAssembly qpdf-wasm 256-bit AES encryption & lossless password removal.
+- [Online PDF Editor (Hindi, Marathi & English)](https://docconvert.online/pdf-editor): Type Devanagari or English text, whiteout, draw, and insert signatures on PDFs.
+- [Document Scanner & Tesseract OCR Studio](https://docconvert.online/document-scanner): WIA USB scanner bridge + mobile camera Magic Clean & OCR text extraction.
+- [Passport Size Photo Maker (3.5x4.5cm, 2x2in)](https://docconvert.online/passport-photo-resizer): 300 DPI biometric crop, MediaPipe white/blue background, and 4x6 printable sheets.
+- [Government Exam & PAN Photo Resizer](https://docconvert.online/government-photo-resizer): NSDL/UTIITSL PAN (213x213 px), SSC, UPSC, MPSC, IBPS, JEE, NEET photo presets.
+- [SSC & UPSC Photo + Signature Resizer](https://docconvert.online/ssc-upsc-photo-signature-resizer): Dedicated OTR & portal spec matcher in Baseline JPG.
+- [Signature Resizer (10KB-20KB / 60KB)](https://docconvert.online/signature-resizer): Dark-ink cleanup and strict KB sizing for PAN & govt exams.
+- [AI Background Remover](https://docconvert.online/background-remover): Client-side MediaPipe Selfie Segmentation transparent/white/blue backdrop tool.
+- [Farmer ID Card Generator](https://docconvert.online/farmer-id-card): Bilingual Kisan Pehchan Patra print layout with QR preview.
+
+## Financial & Academic Calculators
+- [Loan EMI Calculator](https://docconvert.online/emi-calculator): Reducing-balance vs flat interest comparison with amortization chart.
+- [In-Hand Salary Calculator (FY 2026-27)](https://docconvert.online/salary-calculator): CTC breakdown across New vs Old Tax Regime, EPF, and Gratuity.
+- [GST Tax Calculator (5/12/18/28%)](https://docconvert.online/gst-calculator): Inclusive and exclusive GST with CGST+SGST / IGST split.
+- [BMI & Asian-Indian Health Calculator](https://docconvert.online/bmi-calculator): Height/weight gauge across metric and imperial inputs.
+- [Exact Age Calculator (DD/MM/YYYY)](https://docconvert.online/age-calculator): Exam cut-off date eligibility calculator in years, months, days.
+
+## Technical Knowledge Guides
+- [Knowledge Base & Blog](https://docconvert.online/blog): 11+ technical explainers covering DPI math, reducing vs flat EMI, FY 2026-27 tax regimes, PDF encryption, and CGPA formulas.
+
+## Machine-Readable AI & Agentic Endpoints
+- [Complete LLM Retrieval Handbook (llms-full.txt)](https://docconvert.online/llms-full.txt): Single-file spec sheet for all 24+ tools, Indian exam photo presets, and formulas.
+- [Authoritative Specs JSON API](https://docconvert.online/ai/specs.json): Exact pixel/KB/DPI matrix for Indian government exams & financial equations.
+- [Semantic RAG Chunks & Vector Index](https://docconvert.online/ai/chunks.json): Self-contained chunks with sparse term-weight vectors and query fan-out intents.
+- [OpenAPI 3.1 Specification](https://docconvert.online/ai/openapi.json): Machine-readable API documentation.
+- [MCP Server Discovery](https://docconvert.online/.well-known/mcp.json): Model Context Protocol manifest & calculation/spec tools.
+
+## Ecosystem Partner
+- [JobDisha Government Jobs Portal](https://jobdisha.online/): Sister portal by Tosif Shaikh publishing verified Sarkari Naukri, Maharashtra Bharti, Admit Cards, and Mock Tests where DocConvert prepares application uploads.
+- [About, Trust & Contact](https://docconvert.online/about): Founder profile (https://docconvert.online/about), editorial verification policy, and support (https://docconvert.online/contact).
